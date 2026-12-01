@@ -1,0 +1,4 @@
+# Dépendances minimales du digest Telegram (GitHub Actions) : sans Streamlit ni Plotly
+yfinance>=0.2.66
+pandas>=2.1
+requests>=2.31
